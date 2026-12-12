@@ -316,3 +316,18 @@ footer p {
 .login-section a:hover {
     color: #d49b55;
 }
+
+.buy-button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    margin: 15px;
+    cursor: pointer;
+}
+
+.buy-button:hover {
+    background-color: #218838;
+}
