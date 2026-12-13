@@ -559,3 +559,11 @@ footer p {
 .contact-form button:hover {
     background-color: #d49b55;
 }
+
+
+/* Responsive Images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
