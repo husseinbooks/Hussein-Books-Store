@@ -365,3 +365,31 @@ footer p {
     font-family: Arial, sans-serif;
     font-size: 15px;
 }
+
+
+.success-section {
+    width: 70%;
+    margin: 100px auto;
+    padding: 40px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.success-section h1 {
+    color: #28a745;
+    font-size: 30px;
+}
+
+.success-section p {
+    color: #555555;
+    font-size: 17px;
+    margin: 20px;
+}
+
+#countdown {
+    color: #243447;
+    font-weight: bold;
+    font-size: 22px;
+}
