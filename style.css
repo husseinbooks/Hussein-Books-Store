@@ -645,3 +645,30 @@ img {
     text-align: right;
     line-height: 1.8;
 }
+/* Book Page Right Alignment */
+
+.book-page {
+    direction: rtl;
+    text-align: right;
+}
+
+.book-page h2 {
+    text-align: right;
+}
+
+.book-page .buy-button {
+    display: inline-block;
+    margin: 20px 0;
+}
+
+.book-page .back-home {
+    display: inline-block;
+    text-align: right;
+    color: #243447;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+.book-page .back-home:hover {
+    color: #d49b55;
+}
