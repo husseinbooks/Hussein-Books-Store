@@ -567,3 +567,67 @@ img {
     max-width: 100%;
     height: auto;
 }
+
+
+/* Tablet Screens */
+
+@media screen and (max-width: 768px) {
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        width: 90%;
+    }
+
+    .about-section,
+    .mission-section,
+    .vision-section,
+    .collection-section {
+        width: 90%;
+    }
+
+    .login-section {
+        width: 80%;
+    }
+
+}
+
+/* Mobile Screens */
+
+@media screen and (max-width: 480px) {
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    #categories {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-section {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .login-section {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .success-section {
+        width: 90%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+}
