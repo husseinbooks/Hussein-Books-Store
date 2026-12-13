@@ -399,3 +399,39 @@ footer p {
     font-weight: bold;
     padding: 12px;
 }
+
+
+/* Services Section */
+
+#services {
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+}
+
+#services h2 {
+    color: #243447;
+    margin-bottom: 30px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+}
+
+.service-card {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+.service-card h3 {
+    color: #243447;
+}
+
+.service-card p {
+    color: #555555;
+    line-height: 1.6;
+}
