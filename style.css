@@ -393,3 +393,9 @@ footer p {
     font-weight: bold;
     font-size: 22px;
 }
+
+#userGreeting {
+    color: #d49b55;
+    font-weight: bold;
+    padding: 12px;
+}
