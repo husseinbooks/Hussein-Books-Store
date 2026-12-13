@@ -36,3 +36,29 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+
+// Success Page Countdown
+
+const countdown = document.getElementById("countdown");
+
+if (countdown) {
+
+    let seconds = 3;
+
+    const timer = setInterval(function () {
+
+        seconds--;
+
+        countdown.textContent = seconds;
+
+        if (seconds === 0) {
+
+            clearInterval(timer);
+
+            window.location.href = "index.html";
+
+        }
+
+    }, 1000);
+}
