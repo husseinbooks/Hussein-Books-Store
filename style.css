@@ -631,3 +631,17 @@ img {
     }
 
 }
+
+.book-details {
+    direction: rtl;
+    text-align: right;
+}
+
+.book-details h3 {
+    text-align: right;
+}
+
+.book-details p {
+    text-align: right;
+    line-height: 1.8;
+}
