@@ -111,7 +111,7 @@ img{max-width:100%;height:auto}
 }
 .contact-info {
     background-color: #243447;
-    color: white;
+    color: gold;
     padding: 20px;
     margin: 20px 0;
     border-radius: 10px;
@@ -124,5 +124,5 @@ img{max-width:100%;height:auto}
 }
 
 .contact-info a:hover {
-    color:red;
+    color: red;
 }
