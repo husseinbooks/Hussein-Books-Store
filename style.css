@@ -435,3 +435,63 @@ footer p {
     color: #555555;
     line-height: 1.6;
 }
+
+
+/* About Page */
+
+.about-section,
+.mission-section,
+.vision-section,
+.collection-section {
+    background-color: white;
+    padding: 30px;
+    margin: 25px auto;
+    width: 80%;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+/* About Image */
+
+.about-image {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Section Headings */
+
+.about-section h2,
+.mission-section h2,
+.vision-section h2,
+.collection-section h2 {
+    color: #243447;
+    text-align: center;
+}
+
+/* Section Paragraphs */
+
+.about-section p,
+.mission-section p,
+.vision-section p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Book Categories */
+
+.collection-section ul {
+    padding-left: 30px;
+}
+
+.collection-section li {
+    color: #555555;
+    padding: 8px;
+    margin: 5px;
+}
