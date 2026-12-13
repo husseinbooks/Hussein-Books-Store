@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Login - BookStore</title>
+    <title>Login - Hussein Books Store</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +14,7 @@
 <body>
 
     <header>
-        <h1>BookStore</h1>
+        <h1>Hussein Books Store</h1>
 
         <nav>
             <ul>
@@ -30,40 +30,55 @@
 
         <section class="login-section">
 
-            <h2>Welcome Back!</h2>
+            <h2>هلا بسورهة ونورهة</h2>
 
-            <p>Login to your BookStore account</p>
+            <p>سجل حسابك ويانه وضيعة في غياهب الجب</p>
 
-            <form action="#" method="post" class="login-form">
+           
+<form action="register.php" method="post" class="login-form">
 
-                <label for="email">Email Address</label>
+    <label for="fullname">الاسم الجميل</label>
 
-                <input type="email"
-                       id="email"
-                       name="email"
-                       placeholder="Enter your email"
-                       required>
+    <input type="text"
+           id="fullname"
+           name="fullname"
+           placeholder="الاسم الكريم"
+           required>
 
-                <label for="password">Password</label>
+    <label for="email">ايميلك يا حلو</label>
 
-                <input type="password"
-                       id="password"
-                       name="password"
-                       placeholder="Enter your password"
-                       required>
+    <input type="email"
+           id="email"
+           name="email"
+           placeholder="اكتب ايميلك الجميل يا جميل"
+           required>
 
-                <button type="submit">
-                    Login
-                </button>
+    <label for="password">كلمة السر الي الكل يعرفها</label>
 
-            </form>
+    <input type="password"
+           id="password"
+           name="password"
+           placeholder="اكتب كلمة السر الي مو سر"
+           required>
+
+    <label for="notes">ملاحظاتك</label>
+
+    <textarea id="notes"
+              name="notes"
+              rows="5"
+              placeholder="😉اكتب ملاحظاتك المهمة يا مهم"></textarea>
+
+    <button type="submit">Register</button>
+
+</form>
+
 
             <p>
-                Don't have an account?
+                من العصر العباسي وماعندك حساب؟
                 <a href="#">Sign Up</a>
             </p>
 
-            <a href="index.html">Back to Home</a>
+            <a href="index.html">ارجع للصفحة الرئيسية</a>
 
         </section>
 
