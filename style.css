@@ -109,3 +109,20 @@ img{max-width:100%;height:auto}
  .success-section{width:90%;padding:20px}
  header h1{font-size:27px}
 }
+.contact-info {
+    background-color: #243447;
+    color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-info a {
+    color: white;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    color: #d49b55;
+}
