@@ -126,3 +126,31 @@ img{max-width:100%;height:auto}
 .contact-info a:hover {
     color: red;
 }
+.book-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    direction: rtl;
+    text-align: right;
+    background-color: white;
+}
+
+.book-table th,
+.book-table td {
+    border: 1px solid #dddddd;
+    padding: 15px;
+    line-height: 1.8;
+}
+
+.book-table th {
+    background-color: #243447;
+    color: white;
+}
+
+.book-table th[colspan] {
+    text-align: center;
+}
+
+.book-table tr:hover td {
+    background-color: #f5f3ef;
+}
